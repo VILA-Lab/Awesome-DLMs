@@ -1948,6 +1948,11 @@ Super Data Learners: [Diffusion Language Models are Super Data Learners](https:/
 
 ## Applications
 
+[13 Nov 2026] [Diffusion Large Language Models as Judges: Accuracy, Latency and Biases](https://arxiv.org/abs/2611.36705)<br>
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.36705)
+[![Website](https://img.shields.io/badge/Website-9cf)](https://epfl-mints.github.io/dllms-as-judges/)
+[![Star](https://img.shields.io/github/stars/epfl-mints/dllms-as-judges.svg?style=social&label=Star)](https://github.com/epfl-mints/dllms-as-judges)
+
 [7 Aug 2026] [Stoicheia: Character-Level Masked Diffusion for Ancient Greek Textual Restoration, Parsing, and Metrical Scansion](https://arxiv.org/abs/2608.07249)<br>
 [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2608.07249)
 [![Star](https://img.shields.io/github/stars/ericu9500/stoicheia.svg?style=social&label=Star)](https://github.com/ericu9500/stoicheia)
